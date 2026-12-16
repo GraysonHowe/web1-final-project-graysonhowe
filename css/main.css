@@ -60,6 +60,8 @@ table {
 	box-sizing: border-box;
 }
 
+
+
 /* This is just me setting up the font family. When I typed Open sans into vhs emmet gave me like 20 different fonts, I'm not sure if it's suppose to do that  */
 body {
 	font-family:  'Open Sans', 'Helvetica Neue', sans-serif;
@@ -108,6 +110,7 @@ input {
 	/* I used Margin-left to push it away from the left side of the page */
 	margin-left: 50px;
 	font-size: large;
+	border: 2px solid #222;
 	
 	
 }
@@ -164,7 +167,7 @@ main p {
 .About h2 {
 	font-size: 70px;
 	background-color:#ffe6ac;
-	/* I added the -5 margin because there was a black line about the h2 that shouldn't have been there I was messing around for abit and adding this worked. This was added for different parts of the code for the same reason so this will be the only time I bring it up */
+	/* I added the -5 margin because there was a black line in the h2 that shouldn't have been there I was messing around for abit and adding this worked. This was added for different parts of the code for the same reason so this will be the only time I bring it up */
 	margin-top: -5px;
 	
 }
@@ -229,6 +232,7 @@ main p {
 }
 
 .Marketing h3 {
+	/* Most of this project was just me messing around with the pixels trying to get them to look as much like the brightspace example as possible  */
 	font-size: 100px;
 	background-color: #ffe6ac;
 	margin-top: -3px;
@@ -374,6 +378,7 @@ main p {
 	font-size: 50px;
 	margin-left: 50px;
 	margin-bottom: 20px;
+	border: 2px solid #c78c06;
 }
 
 .t1 h2 {
@@ -382,6 +387,7 @@ main p {
 	height: 300px;
 	width:100%;
 	color: #222;
+	/* I had to make the posisiton absolute casue when I had it relative it wasn't doing what I wanted it to do */
 	position:absolute;
 
 }
@@ -415,7 +421,7 @@ main p {
 	background-color: #ffe6ac;
 }
 
-/* I basically just copied the code from the section above and just changed the function name */
+/* I basically just copied the code from the section above and just changed the function names */
 
 .t2 img {
 	width: 100%;
@@ -445,3 +451,85 @@ main p {
 	color: #222;
 	background-color: #ffe6ac;
 }
+
+.Contact h2 {
+	font-size: 50px;
+	color: #222;
+	background-color:#ffe6ac;
+}
+
+.Contact h3 {
+	font-size: 25px;
+	color: #222;
+	background-color:#ffe6ac;
+	margin-top: 10px;
+}
+
+
+.Send label {
+	display: block;
+	font-size: 40px;
+	margin-bottom: 10px;
+	margin-top: 30px;
+}
+
+.Send textarea {
+	display: block;
+	width: 90%;
+	height: 100px;
+	border: 2px solid #222;
+	margin-left: 20px;
+	margin-right: 30px;
+}
+
+.Send button {
+	display: inline-block;
+	background-color: #222;
+	color: #c78c06;
+	margin-left: 20px;
+	padding: 2px;
+}
+
+.Hours h3 {
+	font-size: 50px;
+	color: #222;
+	background-color: #ffe6ac;
+	margin-top: 10px;
+}
+
+.Hours table {
+	width: 100%;
+	/* for the literal longest time I couldn't figure out why my border wasn't showing up in my code, Turns out my dumbass forgot to make it solid so it wasn't working  */
+	border: 2px solid #222;
+	font-size: 20px;
+	background-color: white;
+}
+
+.Hours th {
+	background-color: #ffe6ac;
+	padding: 20px; 
+	border: 2px solid #222;
+	margin-right: 20px;
+}
+
+.Hours td {
+	padding: 20px;
+	border: 2px solid #222;
+	text-align: left;
+	background-color: white;
+}
+
+/* I couldn't figure out why my map wasn't appearing on my website so there is no map section of the website */
+
+.Footer p {
+	color: #c78c06;
+	background-color: #222;
+	padding: 20px;
+	text-align: left;
+	font-size: 20px;
+}
+
+
+/* I apologise that this website is not finished but I tried my best with the time that I had left, Everything you see here was the result of a 12 hour straight coding session as again my STUPID ASS put this off till the very last second, at the time that I am writing this it is 3:41 AM. All and all i'm pretty happy with how the website turned out even though it's not a perfect copy of the brightspace, this assingment was a lot more fun to work on than I thought it would be, again apologies for the incompletion but I tried my best */
+
+
