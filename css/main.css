@@ -1,0 +1,223 @@
+/* Ai Promt : Genereate the css meyerweb reset */
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+
+body {
+	line-height: 1;
+}
+
+ol, ul {
+	list-style: none;
+}
+
+blockquote, q {
+	quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+
+* {
+	box-sizing: border-box;
+}
+
+/* This is just me setting up the font family. When I typed Open sans into vhs emmet gave me like 20 different fonts, I'm not sure if it's suppose to do that  */
+body {
+	font-family:  'Open Sans', 'Helvetica Neue', sans-serif;
+	background-color: #ffe6ac;
+	margin: 0;
+	padding: 0;
+}
+
+/* This is just me setting up how the background of the header seciton should look color and width wise  */
+header {
+	background-color: white;
+	width: 100%;
+}
+
+header img {
+	width: 100%;
+	height:200px;
+	/* My image was all blurry and it was taking up the whole screen which I didn't want so I was just messing around with different functions for awhile and I landed on this Object-Fit this made the image less blurry and I thought it looked nice so I kept this code */
+	object-fit: contain;
+	/* This is just making the image stay on the left side of the screen */
+	object-position:left;
+	background-color: #c78c06;
+	
+}
+
+nav ul {
+	text-align: center;
+	
+}
+
+nav li {
+	color: #c78c06;
+	padding: 15px;
+	font-size: 18px;
+	background-color: #222;
+	/* The -5 margin was added cause there was a stupid white line that was angering me so after alot of fooling around this funciton worked  */
+	margin-top: -5px;
+	
+}
+
+/* This part of the code is for the search bar, I spent way more time on this the I care to admit, I spent about an hour trying to figure out why some stuff wasn't working.  */
+input {
+	
+	width: 85%;  
+	padding: 15px;
+	/* I used Margin-left to push it away from the left side of the page */
+	margin-left: 50px;
+	font-size: large;
+	border: #222;
+	border-radius: 15%;
+	
+}
+
+
+/* Welcome Page */
+
+main img {
+	width: 100%;
+	height: 1000px;
+	
+	
+}
+
+/* I can't move the black box up higher without removing the image entirely I don't know why */
+ main h1  {
+	font-size: 150px;
+	color: white;
+	padding: 10px;
+	/* This is adding that black box that's behind the text. What I did was I just selcted a color and on the color pick I just lowered opacity till I thought it matched the brightspace example */
+	background-color: rgba(0, 0, 0, 0.729);
+	margin-top: -500px;
+	/* Originally I had this set to absolute which was causing way to many issues so I changed both of the text areas to relative and that fixed it for the most part  */
+	position: relative;
+}
+
+main p {
+	color: white;
+	font-size: large;
+	background-color: rgba(0, 0, 0, 0.729);
+	position: relative;
+	
+}
+
+.Connect {
+	/* This is adding the connect with us button  */
+	display: inline-block;
+	background-color:#c78c06;
+	color:#222;
+	padding: 40px;
+	margin: 10px;
+	font-size: large;
+	
+}
+
+
+.About img {
+	padding: 15px;
+	background-color:#ffe6ac;
+	width: 100%;
+	height: 700px;
+}
+
+.About h2 {
+	font-size: 70px;
+	background-color:#ffe6ac;
+	/* I added the -5 margin because there was a black line about the h2 that shouldn't have been there I was messing around for abit and adding this worked. This was added for different parts of the code for the same reason so this will be the only time I bring it up */
+	margin-top: -5px;
+	
+}
+
+
+.About p {
+	font-size: large;
+	background-color:#ffe6ac;
+	color: #222;
+	padding: 20px
+}
+
+
+.Service h2 {
+	font-size: 100px;
+	background-color: white;
+	padding: 30px;
+
+}
+/* I have no idea why the image is so blurry on the website nothing I try is working */
+.Service img {
+	width: 100%;
+	height:700px;
+	background-color:#ffe6ac;
+	
+}
+
+.Service h3 {
+	font-size:100px;
+	background-color: #ffe6ac;
+	margin-top: -3px;
+	padding: 30px;
+
+}
+
+.Service p {
+	font-size: large;
+	background-color:#ffe6ac;
+	color: #222;
+	padding: 20px;
+	
+}
+
+.Learn {
+	display: inline-block;
+	background-color: #222;
+	color: white;
+	padding:20px;
+	font-size: 50px;
+	margin-left: 50px;
+	
+}
+
+/* The next few pages are going to be the same code but with different words so i'm not going to comment on the stuff below till I reach the our vision page  */
+
