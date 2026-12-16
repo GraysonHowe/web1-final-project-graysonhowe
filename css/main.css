@@ -213,11 +213,134 @@ main p {
 	display: inline-block;
 	background-color: #222;
 	color: white;
-	padding:20px;
+	padding:50px;
 	font-size: 50px;
 	margin-left: 50px;
+	margin-bottom: 20px;
 	
 }
 
 /* The next few pages are going to be the same code but with different words so i'm not going to comment on the stuff below till I reach the our vision page  */
+
+
+.Marketing img {
+	width: 100%;
+	height: 700px;
+	background-color: #ffe6ac;
+}
+
+.Marketing h3 {
+	font-size: 100px;
+	background-color: #ffe6ac;
+	margin-top: -3px;
+	padding: 30px;
+}
+
+.Marketing p {
+	font-size: large;
+	background-color: #ffe6ac;
+	color: #222;
+	padding: 20px;
+}
+
+.Mplans {
+	display: inline-block;
+	background-color: #222;
+	color: white;
+	padding: 50px;
+	font-size: 50px;
+	margin-left: 50px;
+	margin-bottom: 20px;
+}
+
+.Video img {
+	width: 100%;
+	height: 700px;
+	background-color: #ffe6ac;
+}
+
+.Video h3 {
+	font-size: 100px;
+	background-color: #ffe6ac;
+	margin-top: -3px;
+	padding: 30px;
+}
+
+.Video p {
+	font-size: large;
+	background-color: #ffe6ac;
+	color: #222;
+	padding: 20px;
+}
+
+.Vplans {
+	display: inline-block;
+	background-color: #222;
+	color: white;
+	padding: 50px;
+	font-size: 50px;
+	margin-left: 50px;
+	margin-bottom: 20px;
+}
+
+.Web img {
+	width: 100%;
+	height: 700px;
+	background-color: #ffe6ac;
+}
+
+.Web h3 {
+	font-size: 100px;
+	background-color: #ffe6ac;
+	color: #222;
+	padding:20px;
+}
+
+.Web p {
+	font-size: large;
+	background-color: #ffe6ac;
+	color: #222;
+	padding: 20px;
+}
+
+.Wplans {
+	display: inline-block;
+	background-color:#222 ;
+	color: white;
+	padding: 50px;
+	font-size: 50px;
+	margin-left: 20px;
+	margin-bottom: 20px;
+}
+
+.Print img {
+	width: 100%;
+	height: 700px;
+	background-color: #ffe6ac;
+}
+
+.Print h3 {
+	font-size: 100px;
+	background-color: #ffe6ac;
+	color: #222;
+	padding: 20px;
+}
+
+.Print p {
+	font-size: large;
+	background-color: #ffe6ac;
+	color: #222;
+	padding: 20px;
+}
+
+.Pplans {
+	display: inline-block;
+	background-color: #222;
+	color: white;
+	padding: 50px;
+	font-size: 50px;
+	margin-left: 50px;
+	margin-bottom: 20px;
+}
+
 
